@@ -1,4 +1,4 @@
-> 1. [Einleitung](https://github.com/Pfeifenjoy/compilerbau-WS17-18/wiki/Einleitung)
+1. [Einleitung](https://github.com/Pfeifenjoy/compilerbau-WS17-18/wiki/Einleitung)
 2. [Installation](https://github.com/Pfeifenjoy/compilerbau-WS17-18/wiki/Installation)
     + [Voraussetzungen](https://github.com/Pfeifenjoy/compilerbau-WS17-18/wiki/Installation/#voraussetzungen)
     + [Erstellungsprozess](https://github.com/Pfeifenjoy/compilerbau-WS17-18/wiki/Installation/#erstellungsprozess)
