@@ -1,4 +1,4 @@
-1. [Einleitung](https://github.com/Pfeifenjoy/compilerbau-WS17-18/wiki/Einleitung)
+> 1. [Einleitung](https://github.com/Pfeifenjoy/compilerbau-WS17-18/wiki/Einleitung)
 2. [Installation](https://github.com/Pfeifenjoy/compilerbau-WS17-18/wiki/Installation)
     + [Voraussetzungen](https://github.com/Pfeifenjoy/compilerbau-WS17-18/wiki/Installation/#voraussetzungen)
     + [Erstellungsprozess](https://github.com/Pfeifenjoy/compilerbau-WS17-18/wiki/Installation/#erstellungsprozess)
@@ -7,6 +7,6 @@
 3. [Architektur](https://github.com/Pfeifenjoy/compilerbau-WS17-18/wiki/Architektur)
     + [Implementierung der Hauptbibliothek](https://github.com/Pfeifenjoy/compilerbau-WS17-18/wiki/Architektur#implementierung-der-hauptbibliothek)
     + [Implementierung des Testframeworks](https://github.com/Pfeifenjoy/compilerbau-WS17-18/wiki/Architektur#implementierung-des-testframeworks)
-4. Organisation
-    + Teammitglieder
-    + Aufgabenverteilung
+4. [Organisation|(https://github.com/Pfeifenjoy/compilerbau-WS17-18/wiki/Organisation)
+    + [Teammitglieder](https://github.com/Pfeifenjoy/compilerbau-WS17-18/wiki/Organisation#teammitglieder)
+    + [Aufgabenverteilung](https://github.com/Pfeifenjoy/compilerbau-WS17-18/wiki/Organisation#aufgabenverteilung)
