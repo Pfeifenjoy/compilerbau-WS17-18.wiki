@@ -1,6 +1,6 @@
 1. [Einleitung](https://github.com/Pfeifenjoy/compilerbau-WS17-18/wiki/Einleitung)
 2. [Installation](https://github.com/Pfeifenjoy/compilerbau-WS17-18/wiki/Installation)
-    + Voraussetzungen
+    + [Voraussetzungen](https://github.com/Pfeifenjoy/compilerbau-WS17-18/wiki/Installation/#voraussetzungen)
     + Erstellungsprozess
     + Ausführen des Testframeworks
     + Bedienung des Compilers
