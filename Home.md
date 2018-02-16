@@ -1,1 +1,1 @@
-Welcome to the compilerbau-WS17-18 wiki!
+Dieses Wiki enthält die Dokumentation zu unserem Projekt zur Vorlesung: Spezielle Kapitel der Praktischen Informatik: Compilerbau an der Universität Tübingen.
