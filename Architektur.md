@@ -26,3 +26,6 @@ Die Implementierung des jeweiligen Schrittes ist unter den entsprechenden Ordner
 | Typchecker    | src/TypeChecker.hs   |  
 | Codegenerator | src/Codegen/*        |
 | Testframework | test/*               |
+
+
+## Implementierung des Testframeworks
