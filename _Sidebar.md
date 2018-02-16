@@ -1,4 +1,4 @@
-1. Einleitung
+1. [Einleitung](https://github.com/Pfeifenjoy/compilerbau-WS17-18/wiki/Einleitung)
 2. Installation
     + Voraussetzungen
     + Erstellungsprozess
