@@ -2,6 +2,15 @@ Im folgenden werden die Schritte zur Installation des Compilers beschrieben.
 
 ## Voraussetzungen
 
+Es werden folgende Programme benötigt.
+
+* GHC >= v8.0.1
+* Cabal >= v1.24.0
+* JRE >= 1.8
+* Git >= 2.14.3
+
+## Erstellungsprozess
+
 Um den Java Compiler zu bauen muss zuerst das Repository heruntergeladen werden. Hierzu kann git verwendet werden. Falls Git nicht auf dem Rechner installiert ist, kann das Repository alternativ auch über das WebUI von Github heruntergeladen werden.
 
 ```bash
