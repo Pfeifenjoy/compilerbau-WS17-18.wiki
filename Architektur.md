@@ -98,3 +98,16 @@ whileLoopCOnditionTypedABS repräsentiert in diesem Fall die zu erwartende getyp
 Innerhalb der **test-core repl** können die Tests dann automatisiert ausgeführt werden.
 
 ![Test-core repl](https://github.com/Pfeifenjoy/compilerbau-WS17-18/blob/master/figs/test-core.gif?raw=true)
+
+### Beispielprogramme
+
+Neben den Tesfällen, die lediglich die reine Funktionalität des Compilers abdecken, gibt es noch eine Reihe von *realistischeren* Anwendungsprogrammen für den Compiler. Diese finden sich unter **test/ExampleProgramms** und wurden über das Aufrufen des erzeugten .class-Files mit *normalen* Java-Programmen (und einer Ausgabe über System.out.println) getestet.
+
+* Fakultät
+* Fibonacci (rekursiv)
+* Fibonacci (iterativ)
+* Abgerundete Wurzel
+* Gauß-Summe 
+* Multiplikaton
+* a^b
+* Primzahlentest und nächste Primzahl bestimmen
