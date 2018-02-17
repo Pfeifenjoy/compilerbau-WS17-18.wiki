@@ -21,7 +21,7 @@ git clone \
 
 Dadurch wird das Repository in den Ordner „compilerbau-WS17-18“ geladen.
 
-Anschließend muss in den Ordner des Quellcodes gewechselt werden. Dieser kann mit Hilfe von Cabal erstellt und installiert werden. Durch cabal install wird das Kommando jc installiert. Falls sich jc nicht im Pfad beﬁndet kann es alternativ mit cabal exec jc ausgeführt werden.
+Anschließend muss in den Ordner des Quellcodes gewechselt werden. Dieser kann mit Hilfe von Cabal erstellt und installiert werden. Durch cabal install wird das Kommando jc installiert. Falls sich jc nicht im Pfad beﬁndet kann es alternativ mit ```cabal exec jc``` ausgeführt werden.
 
 ```bash
 cd compilerbau-WS17-18/project
