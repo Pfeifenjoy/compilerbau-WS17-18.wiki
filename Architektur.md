@@ -29,3 +29,72 @@ Die Implementierung des jeweiligen Schrittes ist unter den entsprechenden Ordner
 
 
 ## Implementierung des Testframeworks
+
+Das Testframework besteht aus 3 Teilen. Aus dem Framework-Kern, den einzelnen Tesfällen und Beispielprogramme, für die der Compiler korrekte Übersetzungen liefert. 
+
+### Framework-Kern
+
+Der Framework-Kern implementiert die grundlegenden Funktionen zum automatisierten Testen von Testfällen und befindet sich unter **test/Utils/SUtils.hs**
+
+### Testfälle
+
+Die Testfälle befinden sich in den Ordnern **Correct** (für korrekte Testfälle) und **Wrong** (für entweder syntaktisch falsche Testfälle, oder Tesfälle, bei denen ein Typfehler auftritt).
+
+Ein Testfall ist wie folgt implementiert:
+
+Innerhalb des jeweiligen Ordners (Correct bzw. Wrong) liegen weitere Ordner mit den jeweiligen Namen der Testfälle. Innerhalb des Ordners liegt eine Class.java Datei, die das jeweilige Java-Programm repräsentiert. Neben der .java Klasse liegt in diesem Ordner noch eine Haskell-Datei namens Steps.hs. Diese Datei enthält die einzelnen Schritte des Compilers: 
+
+* Zu erwartende Tokens
+* Zu erwartende abstrakte Syntax
+* Zu erwartende getypte abstrakte Syntax
+
+Neben der Steps.hs liegt noch eine Classfile.hs Datei bei. Diese enthält die Struktur des zu erwartenden Classfiles (im Haskell-Format).
+
+Ingesamt besteht das Test-Framework aus 21 gültigen und 12 ungültigen Testfälllen.
+
+### Aufbau eines Testfiles
+
+Ein Testfile ist wie folgt aufgebaut (hier am Beispiel der leeren Klasse - Ordnername EmptyClass):
+
+Zugrunde liegende Java-Datei (gespeichert als **Class.java**)
+
+```java
+class Test {
+}
+``` 
+
+Zugehörige **Steps.hs**
+
+```haskell
+module  Correct.EmptyClass.Steps where
+
+import           ABSTree
+import           Codegen.Data.ClassFormat
+import           Data.HashMap.Lazy        (fromList)
+import           Lexer.Token
+
+emptyTokens = [Lexer.Token.CLASS,
+              Lexer.Token.IDENTIFIER "Test",
+              Lexer.Token.LEFT_BRACE,
+              Lexer.Token.RIGHT_BRACE
+              ]
+
+emptyABS = [Class "Test" [] []]
+emptyTypedABS = [Class "Test" [] []]
+```
+
+### Automatisiertes testen der Tesfälle
+
+Damit Testfälle automatisiert ausgeführt werden können, müssen sogenannte Unit-Tests angelegt werden. Die einzelnen Test wurden in **test/UnitTests/** angelegt. Ein neuer Unit-Test für den TypChecker kann beispielsweise wie folgt angelegt werden:
+
+```haskell 
+TypeUnit "Correct/WhileLoopCondition" whileLoopConditionTypedABS
+``` 
+
+whileLoopCOnditionTypedABS repräsentiert in diesem Fall die zu erwartende getypte abstrakte Syntax des Java-Files **Correct/WhileLoopCondition/Class.java“. Damit diese eingebunden werden kann, wurden die Testfälle in Haskell als Module implementiert und können somit einfach importiert werden.
+
+### Ausführen des Testframeworks
+
+Innerhalb der **test-core repl** können die Tests dann automatisiert ausgeführt werden.
+
+![Test-core repl](https://github.com/Pfeifenjoy/compilerbau-WS17-18/blob/master/figs/test-core.gif?raw=true)
