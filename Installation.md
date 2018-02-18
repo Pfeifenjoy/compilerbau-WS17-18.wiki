@@ -25,9 +25,9 @@ Anschließend muss in den Ordner des Quellcodes gewechselt werden. Dieser kann m
 
 ```bash
 cd compilerbau-WS17-18/project
+cabal install
 cabal configure
 cabal build
-cabal install
 ```
 
 Sollten benötigte packages nicht installiert sein, müssen sie vorher ggf. mittels ```cabal update``` und ```cabal install``` installiert werden.
