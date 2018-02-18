@@ -85,13 +85,13 @@ emptyTypedABS = [Class "Test" [] []]
 
 ### Automatisiertes testen der Tesfälle
 
-Damit Testfälle automatisiert ausgeführt werden können, müssen sogenannte Unit-Tests angelegt werden. Die einzelnen Test wurden in **test/UnitTests/** angelegt. Ein neuer Unit-Test für den TypChecker kann beispielsweise wie folgt angelegt werden:
+Damit Testfälle automatisiert ausgeführt werden können, müssen sogenannte Unit-Tests angelegt werden. Die einzelnen Tests wurden in **test/UnitTests/** angelegt. Ein neuer Unit-Test für den TypChecker kann beispielsweise in **test/UnitTests/TypeTests.hs** wie folgt angelegt werden:
 
 ```haskell 
 TypeUnit "Correct/WhileLoopCondition" whileLoopConditionTypedABS
 ``` 
 
-whileLoopCOnditionTypedABS repräsentiert in diesem Fall die zu erwartende getypte abstrakte Syntax des Java-Files **Correct/WhileLoopCondition/Class.java“. Damit diese eingebunden werden kann, wurden die Testfälle in Haskell als Module implementiert und können somit einfach importiert werden.
+whileLoopConditionTypedABS repräsentiert in diesem Fall die zu erwartende getypte abstrakte Syntax des Java-Files **Correct/WhileLoopCondition/Class.java**. Damit diese eingebunden werden kann, wurden die Testfälle in Haskell als Module implementiert und können somit einfach importiert werden.
 
 ### Ausführen des Testframeworks
 
