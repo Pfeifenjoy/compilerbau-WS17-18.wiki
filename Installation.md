@@ -66,3 +66,5 @@ optional arguments:
  -h, --help                    show this help message and exit
  --version                     print the program version and exit
 ```
+
+![Java Compiler](https://raw.githubusercontent.com/Pfeifenjoy/compilerbau-WS17-18/master/figs/tui.gif)
