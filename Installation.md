@@ -30,6 +30,8 @@ cabal build
 cabal install
 ```
 
+Sollten benötigte packages nicht installiert sein, müssen sie vorher ggf. mittels ```cabal update``` und ```cabal install``` installiert werden.
+
 ## Ausführen des Testframeworks
 
 Das Testframework ist eine Haskell Testsuite, welche in Cabal erst aktiviert werden muss. Nachdem, oder während, das Project installiert wurde, müssen folgende Befehle ausgeführt werden.
