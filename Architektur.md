@@ -34,7 +34,7 @@ Das Testframework besteht aus 3 Teilen. Aus dem Framework-Kern, den einzelnen Te
 
 ### Framework-Kern
 
-Der Framework-Kern implementiert die grundlegenden Funktionen zum automatisierten Testen von Testfällen und befindet sich unter **test/Utils/SUtils.hs**
+Der Framework-Kern implementiert die grundlegenden Funktionen zum automatisierten Testen von Testfällen und befindet sich unter **test/Utils/SUnit.hs**
 
 ### Testfälle
 
