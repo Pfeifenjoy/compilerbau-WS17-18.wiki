@@ -38,7 +38,7 @@ Das Testframework ist eine Haskell Testsuite, welche in Cabal erst aktiviert wer
 cabal configure --enable-tests
 ```
 
-Anschließend kann mit dem Befehl ```cabal test --show-streaming``` das Testframework ausgeführt werden oder mit cabal repl test-core in den interaktiven Modus gesprungen werden.
+Anschließend kann mit dem Befehl ```cabal test --show-details streaming``` das Testframework ausgeführt werden oder mit cabal repl test-core in den interaktiven Modus gesprungen werden.
 
 ```bash
 cabal repl test-core
